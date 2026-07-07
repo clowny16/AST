@@ -1,0 +1,830 @@
+Generating 50 product images...
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-skinny-jeans.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-cropped-tank.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-cropped-tank.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  OK womens-crew-neck-tshirt.png (64KB)
+  OK womens-skinny-jeans.png (57KB)
+  OK womens-oversized-hoodie.png (124KB)
+  OK womens-cropped-tank.png (75KB)
+  OK womens-denim-jacket.png (101KB)
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-floral-dress.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-pleated-skirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-pleated-skirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  OK womens-floral-dress.png (101KB)
+  OK womens-pleated-skirt.png (86KB)
+  OK womens-joggers.png (72KB)
+  OK womens-satin-shirt.png (55KB)
+  OK womens-knit-cardigan.png (115KB)
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-wide-leg-trousers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-puff-sleeve-blouse.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-leggings.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-leggings.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  OK womens-wide-leg-trousers.png (55KB)
+  OK womens-graphic-tee.png (66KB)
+  OK womens-cargo-pants.png (69KB)
+  OK womens-puff-sleeve-blouse.png (81KB)
+  OK womens-leggings.png (80KB)
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-linen-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-polo-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for womens-zip-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-linen-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-polo-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for womens-zip-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for womens-linen-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for womens-polo-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for womens-zip-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL womens-zip-sweatshirt.png
+  FAIL womens-linen-shorts.png
+  FAIL womens-polo-tshirt.png
+  OK womens-puffer-vest.png (81KB)
+  OK womens-maxi-dress.png (55KB)
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-polo-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-bomber-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-pullover-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-crew-neck-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-slim-jeans.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-polo-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-bomber-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-pullover-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-crew-neck-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-slim-jeans.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-polo-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-bomber-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-pullover-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-slim-jeans.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-crew-neck-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL mens-crew-neck-tshirt.png
+  FAIL mens-slim-jeans.png
+  FAIL mens-pullover-hoodie.png
+  FAIL mens-polo-shirt.png
+  FAIL mens-bomber-jacket.png
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-cargo-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-flannel-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-chino-pants.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-chino-pants.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-cargo-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-flannel-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-chino-pants.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-cargo-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-flannel-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL mens-chino-pants.png
+  FAIL mens-cargo-shorts.png
+  FAIL mens-flannel-shirt.png
+  FAIL mens-denim-jacket.png
+  FAIL mens-joggers.png
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-vneck-sweater.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-crew-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-linen-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-graphic-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-overshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-crew-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-linen-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-graphic-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-overshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-vneck-sweater.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-crew-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-graphic-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-overshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-linen-shirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-vneck-sweater.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL mens-graphic-hoodie.png
+  FAIL mens-vneck-sweater.png
+  FAIL mens-linen-shirt.png
+  FAIL mens-crew-sweatshirt.png
+  FAIL mens-overshirt.png
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-performance-tee.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-quilted-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-puffer-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-henley.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for mens-relaxed-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-performance-tee.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-quilted-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-puffer-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-henley.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for mens-relaxed-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-performance-tee.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-quilted-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-henley.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-puffer-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for mens-relaxed-shorts.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL mens-performance-tee.png
+  FAIL mens-relaxed-shorts.png
+  FAIL mens-quilted-vest.png
+  FAIL mens-henley.png
+  FAIL mens-puffer-jacket.png
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-denim-overalls.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-graphic-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-polo.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-denim-overalls.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-graphic-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-polo.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-denim-overalls.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-graphic-tshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-hoodie.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-joggers.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-polo.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL kids-graphic-tshirt.png
+  FAIL kids-denim-overalls.png
+  FAIL kids-hoodie.png
+  FAIL kids-joggers.png
+  FAIL kids-polo.png
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-leggings.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-shorts-set.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-puffer-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 1 failed for kids-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-leggings.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-shorts-set.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-puffer-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 2 failed for kids-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 0)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-denim-jacket.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 1)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-leggings.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 4)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-shorts-set.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 2)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-puffer-vest.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+Failed to make image generation request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at ZAI.createImageGeneration (file:///home/z/my-project/node_modules/z-ai-web-dev-sdk/dist/index.js:265:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateImage (file:///home/z/my-project/scripts/generate-images.mjs:68:24)
+    at async Promise.all (index 3)
+    at async main (file:///home/z/my-project/scripts/generate-images.mjs:95:21)
+  Attempt 3 failed for kids-sweatshirt.png: API request failed with status 429: {"error":"Too many requests, please try again later"}
+  FAIL kids-denim-jacket.png
+  FAIL kids-leggings.png
+  FAIL kids-puffer-vest.png
+  FAIL kids-sweatshirt.png
+  FAIL kids-shorts-set.png
+
+Done! Generated: 17, Failed: 33, Total: 50

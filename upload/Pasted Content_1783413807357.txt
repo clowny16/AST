@@ -1,0 +1,997 @@
+Website name  : AESTHETE 
+Page
+Purpose
+Home
+Introduces the brand and showcases featured products, offers, and categories. 
+Header
+Logo
+Navigation menu
+Search bar
+Wishlist
+Cart
+Login/Register
+Hero Banner
+Large promotional image or video
+Headline
+Short description
+Call-to-action (e.g., "Shop Now")
+Categories
+Featured product categories with icons or images
+Example: Electronics, Fashion, Home & Kitchen
+Featured Products
+Best-selling or handpicked products
+Product image, name, price, rating, Add to Cart
+Special Offers
+Discounts
+Flash sales
+Coupon banners
+New Arrivals
+Recently added products
+Best Sellers
+Most popular products
+Featured Brands
+Brand logos or collections
+Why Choose Us
+Free shipping
+Secure payments
+Easy returns
+Quality guarantee
+Customer Reviews
+Ratings and testimonials
+Customer photos (optional)
+Promotional Banner
+Seasonal sales
+Limited-time offers
+New collection
+Newsletter Signup
+Email subscription form
+Discount incentive (e.g., "Get 10% Off")
+Blog/Buying Guides (Optional)
+Latest articles
+Product tips
+Buying guides
+Instagram/Social Feed (Optional)
+User-generated content
+Social media posts
+Footer
+Quick links
+Customer support
+Contact information
+Social media links
+Payment method icons
+Privacy Policy
+Terms & Conditions
+Shipping & Return Policy
+Copyright
+
+Shop
+Displays all products with filters and sorting options. , Hero Banner, Featured Categories, New Arrivals, Best Sellers, Trending Products, Featured Brands, Offers, Customer Reviews, Newsletter, FAQ, Footer
+Product Category Pages
+Organizes products by category (e.g., Electronics, Clothing). 
+Product Details Page
+Includes product images, description, price, specifications, reviews, and Add to Cart button.
+Search Results
+Helps customers quickly find products.
+Shopping Cart
+Shows selected items before checkout.
+Checkout
+Collects shipping, billing, and payment information.
+My Account
+Allows users to register, log in, manage orders, addresses, and wishlists.
+Wishlist
+Lets customers save products for later.
+Order Tracking
+Enables customers to check order status.
+About Us
+Shares the company's story and builds trust.
+Contact Us
+Provides contact form, email, phone, and support details.
+FAQ
+Answers common questions about products, shipping, payments, and returns.
+Privacy Policy
+Explains how customer data is collected and used.
+Terms & Conditions
+Defines the rules for using the website.
+Shipping Policy
+Details shipping methods, costs, and delivery times.
+Return & Refund Policy
+Explains returns, exchanges, and refunds.
+Payment Methods
+Lists accepted payment options.
+Blog (Optional)
+Publishes articles, buying guides, and product updates.
+Offers/Deals (Optional)
+Highlights discounts, coupons, and seasonal sales.
+404 Page
+Helps users recover from broken or invalid links.
+
+
+Design - <!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AESTHETE | The Art of Essentials</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#4f453c",
+                    "surface-container-high": "#e9e8e7",
+                    "primary-fixed": "#e5e2e1",
+                    "outline": "#747878",
+                    "on-secondary-fixed": "#1a1c1b",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed-dim": "#c7c6c5",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-tint": "#5f5e5e",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#221a13",
+                    "on-secondary-fixed-variant": "#464746",
+                    "secondary": "#5e5e5d",
+                    "surface-dim": "#dbdad9",
+                    "on-surface-variant": "#444748",
+                    "surface-container-low": "#f5f3f3",
+                    "surface-variant": "#e4e2e2",
+                    "surface": "#fbf9f8",
+                    "on-tertiary-fixed": "#221a13",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#e0dfde",
+                    "on-primary-container": "#858383",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-surface": "#1b1c1c",
+                    "inverse-primary": "#c8c6c5",
+                    "inverse-on-surface": "#f2f0f0",
+                    "tertiary": "#000000",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#8e8277",
+                    "primary-container": "#1c1b1b",
+                    "inverse-surface": "#303031",
+                    "background": "#fbf9f8",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-secondary-container": "#626361",
+                    "on-error": "#ffffff",
+                    "primary": "#000000",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#f0e0d3",
+                    "on-background": "#1b1c1c",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container": "#efeded",
+                    "secondary-fixed": "#e3e2e0",
+                    "tertiary-fixed-dim": "#d3c4b8",
+                    "surface-bright": "#fbf9f8",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "brand-gold": "#d4af37"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "stack-md": "16px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "stack-sm": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .text-label-caps { text-transform: uppercase; }
+        .hover-gold:hover { color: #d4af37 ! from-brand-gold; }
+        
+        /* Reveal animations */
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Quick Add Drawer Simulation */
+        #quick-add-drawer { transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        
+        /* Smooth zoom on hover */
+        .zoom-container img { transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        .zoom-container:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- 1. Announcement Bar -->
+<div class="bg-primary text-on-primary py-2 text-center overflow-hidden">
+<p class="font-label-caps text-label-caps tracking-[0.2em] animate-pulse">COMPLIMENTARY SHIPPING ON ORDERS OVER $250</p>
+</div>
+<!-- 2. Sticky Header (TopNavBar Component) -->
+<header class="fixed top-0 w-full z-50 transition-all duration-500 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30" id="main-header">
+<div class="flex justify-between items-center px-margin-desktop py-stack-md max-w-container-max mx-auto">
+<!-- Navigation Links (Left) -->
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Shop</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<!-- Logo -->
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="font-display-lg text-display-lg-mobile md:text-headline-md tracking-tighter text-primary">AESTHETE</h1>
+</div>
+<!-- Actions (Right) -->
+<div class="flex items-center gap-stack-md">
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:opacity-70 transition-opacity hidden md:block">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="hover:opacity-70 transition-opacity relative">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-brand-gold text-[8px] text-white rounded-full w-3 h-3 flex items-center justify-center">0</span>
+</button>
+<button class="md:hidden">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- 3. Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-end editorial lifestyle photograph for a luxury fashion brand. A minimalist model stands against a limestone architectural wall in soft, diffused afternoon sunlight. The model is wearing a draped silk trench coat in a neutral sand tone. The overall aesthetic is clean, spacious, and quiet, emphasizing high-quality textures and a light-mode color palette of off-white and warm greys." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIwM6NbEgsybFN1iU_rxazrs4cKOKTA2Sduah0vQkiliGnrLqJj06OE1SoLx2g_tACpiVsyEanWBftPm_KVfZE6k5-YvB26MDT5geBy1qc4V9DW-MOFNhhKExcE3vthJkkfa5yMz4uf5Z-oHZBG_QEPyHLg2-zEpxY_cKTXv9v1egxRx4RGUMc0P4Ao6Kbm2YZF2Ln1Obqke4zCfXWFT1lwFzg4_MEsG-Pwli3aje8aH54FQMzKBDVzw"/>
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<p class="font-label-caps text-label-caps text-primary mb-stack-md tracking-widest reveal">ESTABLISHED 2024</p>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-md reveal delay-100">THE ART OF <br/><span class="italic">ESSENTIALS</span></h2>
+<p class="font-body-lg text-body-lg text-secondary mb-stack-lg max-w-lg reveal delay-200">A curated collection of timeless silhouettes crafted for the modern wardrobe, where form meets function in every stitch.</p>
+<div class="flex flex-col sm:flex-row gap-stack-md reveal delay-300">
+<button class="bg-primary text-on-primary px-10 py-4 font-label-caps text-label-caps tracking-[0.2em] hover:bg-opacity-90 transition-all">Shop Now</button>
+<button class="border border-primary text-primary px-10 py-4 font-label-caps text-label-caps tracking-[0.2em] hover:bg-primary hover:text-white transition-all">Explore Collection</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Featured Collections -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg reveal">
+<h3 class="font-headline-md text-headline-md">THE COLLECTIONS</h3>
+<a class="font-label-caps text-label-caps border-b border-primary pb-1" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter h-[600px]">
+<!-- Women -->
+<div class="md:col-span-1 group relative overflow-hidden zoom-container reveal">
+<img class="w-full h-full object-cover" data-alt="A vertical editorial fashion shot of a woman in a structural black blazer and wide-leg trousers. The background is a clean, bright studio with soft shadows. The overall vibe is powerful yet minimalist, following the light-mode luxury aesthetic with high-contrast primary black elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuK0uE59rOKnqv9UOlKpGkcT_9rsu_gyWiF6yDYpcflf23mJ5rKaZ6iJKbLyzMoEOrASK9OWkKiwwECv9dCjlkwxHCPBg8KE0QegAZIKunIdHfubaSFXlwWRRuYc4y9BSKSPM01ZM39HDx3j263YVzpeOvXij2uVjBI5YZnG14SzbrDVE4BgUV2xM1wd4c0AMuqE6LmORNEvZMv5xQYbnqo83wVcze1LfTm06VQRJAdbJhNtmSFJZYEg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex flex-col justify-end p-stack-lg">
+<h4 class="text-white font-headline-sm mb-2">Women</h4>
+<span class="text-white font-label-caps text-[10px] tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">SHOP CATEGORY</span>
+</div>
+<a class="absolute inset-0" href="#"></a>
+</div>
+<!-- Men -->
+<div class="md:col-span-1 group relative overflow-hidden zoom-container reveal delay-100">
+<img class="w-full h-full object-cover" data-alt="A minimalist fashion portrait of a man wearing a high-quality charcoal cashmere sweater and tailored trousers. The lighting is soft and architectural, casting gentle shadows in a monochromatic white room. The image conveys luxury through texture and fit, fitting perfectly with the AESTHETE brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNZGGHlj0rHhRtCDP0lV7yBhoIvPavLQ1qfnMEh3wWJwcn1-WezC1ZIK1Cs-C5Pg0MQjoGHrVhPKDPGKqDq7t4PDNASrrpmtEBGz6-dDuh1YI_uciVaObps7bBCFg48vjoxsp6JbkHprK04Pa48c6OQ9QoZkEYSvrYOYr7la8t9hYT5v9FiwxmyGlbtnZ7DUBaWLXBxAiyt6AshBMTyWRhFs_GLCt_Eu74k6byFLqYLoEwSc4RcL7EOQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex flex-col justify-end p-stack-lg">
+<h4 class="text-white font-headline-sm mb-2">Men</h4>
+<span class="text-white font-label-caps text-[10px] tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">SHOP CATEGORY</span>
+</div>
+<a class="absolute inset-0" href="#"></a>
+</div>
+<!-- New Arrivals (Larger) -->
+<div class="md:col-span-2 group relative overflow-hidden zoom-container reveal delay-200">
+<img class="w-full h-full object-cover" data-alt="A wide-angle landscape editorial shot of a luxury fashion collection layout on a minimalist marble platform. Features high-end accessories and seasonal garments in a sophisticated palette of cream, tan, and obsidian. The composition is artistic and asymmetric, evoking a sense of curated new arrivals for a premium boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq9mohLPz5UeE7Bp7FhSxM5JwoWP9iSrltVt4E8j1_VUSwuGsMYU454IumwM0ddfEMJ5npBJEt-RfN8FiwylhCW_-4nmJ1yK9dLmTPHkZKcn3TLc2H83YRcoMo_S3vViLVdtGOZJrRoiGjKdZpTQeOgW-FZwy6IfFYXaoMA7BigbcRwDqX53IaSoBGoAqHqMi85VuXYKtJT0IVRFR5mX7uy9vOqjuddnFeVfeWQUfx0y2L136-FXhRYA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex flex-col justify-end p-stack-lg">
+<h4 class="text-white font-display-lg-mobile md:text-headline-md mb-2">New Arrivals</h4>
+<p class="text-white font-body-md opacity-80 mb-4 max-w-xs">Discover the latest additions to our permanent collection.</p>
+<span class="text-white font-label-caps text-[10px] tracking-widest opacity-0 group-hover:opacity-100 transition-opacity uppercase">Discover Newness</span>
+</div>
+<a class="absolute inset-0" href="#"></a>
+</div>
+</div>
+</section>
+<!-- 5. Featured Products -->
+<section class="bg-surface-container-lowest py-section-gap overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg reveal">
+<p class="font-label-caps text-label-caps text-brand-gold mb-2">DISCOVER</p>
+<h3 class="font-display-lg-mobile md:text-headline-md">CURATED FOR YOU</h3>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="group reveal">
+<div class="relative overflow-hidden mb-stack-sm bg-surface-container">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A full-length photo of a minimalist slip dress in heavy cream silk. The dress is shown on a model in a high-end minimalist setting with soft side-lighting. Every fold and texture of the silk is visible. The background is a clean, warm-toned beige wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzZf9v7QpPU-WZSuwtYXF9NyxI4O6O3fxyIxG72pWYw9u2mCxegG2uWQ4DWp_6c_mancacFhVAhTS7MxZZ_XFcfI1bO_lXTzYuCeQe8tn6vkKLswBul59Ixk09p51xpwr5tCXJnmtfhqn6Y2G6LA7F6ImwgnhL3FkiBqGiETM5UoOuK7qMyLaAvgKvCNJOfPJUBLue20ExQwqBax34DuTzCfeXMLLbYLJ7c4ELALLFfvzTvhjDuu_IqA"/>
+<button class="absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+<!-- Quick Add Hover -->
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-white/90 backdrop-blur-md">
+<button class="w-full py-3 bg-primary text-on-primary font-label-caps text-[10px] tracking-widest hover:opacity-90">QUICK ADD</button>
+</div>
+</div>
+<div class="flex justify-between items-start pt-2">
+<div>
+<h5 class="font-body-md text-primary mb-1">Minimalist Silk Dress</h5>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-secondary">(24)</span>
+</div>
+</div>
+<span class="font-body-md font-semibold">$345</span>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group reveal delay-100">
+<div class="relative overflow-hidden mb-stack-sm bg-surface-container">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A tailored wool coat in a deep charcoal grey, featuring clean lines and a structured collar. Shown in a minimalist architectural environment with sharp, crisp lighting. The material looks substantial and high-quality, fitting the premium AESTHETE aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhGTu6M1h-r4GeB0l6Guqqvrsouy-I0k4yKWZiBT9qLGyfiSxNeVqblRqBIvbXx5NOMG5IgRndClwHDVx6MeSFvGOUcKBtUxudwiQ3sW5CbejIDntW3nnMl_RQ8kSYJ6CuKkbGWnGwSumcr3lbj1Agcy7ruN9823rfZeHCM-zS5LkdYPDEGkXgZCA3JaSalrA4aAv4fk2dlva_hlPvzo6G1shDkUXpLZX2UcJBrjJ3LQYHKRGyo6gqYg"/>
+<button class="absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-white/90 backdrop-blur-md">
+<button class="w-full py-3 bg-primary text-on-primary font-label-caps text-[10px] tracking-widest">QUICK ADD</button>
+</div>
+</div>
+<div class="flex justify-between items-start pt-2">
+<div>
+<h5 class="font-body-md text-primary mb-1">Tailored Wool Coat</h5>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-secondary">star</span>
+<span class="text-[10px] text-secondary">(12)</span>
+</div>
+</div>
+<span class="font-body-md font-semibold">$890</span>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group reveal delay-200">
+<div class="relative overflow-hidden mb-stack-sm bg-surface-container">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Wide-leg silk trousers in a deep olive green, styled with a simple white tee. The photo is taken at a low angle in a sun-drenched minimalist loft. The focus is on the fluidity and drape of the fabric, highlighting luxury craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYL8L2FZeFCdN4uqMM8zlXOHOW4nhaJpgxIll5MIKmzkttoDBxRomeOX6MY2Sf_yyecoFAsSPRWyDFHKB7re5jtP9cguquhHYVRaZ3UQhnJg-ycdMIm9s0rH05hGldQcYikZPFzR_i1zsrjSblgvhCq8KwMdQv-jopAdEdyhDknvNFmBWSGm81G3vx9wC_o0xMaLDMX1Hl7RSXBy8vv0n30t0k6n2OqHW9xEwQ0AtKeHaCSIFmdTboKA"/>
+<button class="absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-white/90 backdrop-blur-md">
+<button class="w-full py-3 bg-primary text-on-primary font-label-caps text-[10px] tracking-widest">QUICK ADD</button>
+</div>
+</div>
+<div class="flex justify-between items-start pt-2">
+<div>
+<h5 class="font-body-md text-primary mb-1">Lustrous Silk Trousers</h5>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-secondary">(45)</span>
+</div>
+</div>
+<span class="font-body-md font-semibold">$275</span>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group reveal delay-300">
+<div class="relative overflow-hidden mb-stack-sm bg-surface-container">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A soft cashmere sweater in oatmeal beige, draped over a minimalist chair in a high-key lit room. The tight-knit quality and natural fibers are emphasized through high-resolution photography. The mood is cozy yet extremely upscale and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHP6pFXgKfDouEUsTa6CQGUUwR4Ru6QhAE3hrKft8M8EfwxuWIrfgk6fXT3aNu0Srh51NlHFLx2bZg9xEd4JfYEJP5ALS-rKU56dM3f9wFZf8IWt5HlpkLobttLP4pYw0UrQ0Nc4aSPIJHLlbKvY9oyt7xRl0N6azLjIqxQlQu8TVDZ4GGDmAXkDGsGtWI-Fi3ITOAzmoLtaAmlRjmqZxblQoVEeAyy1TnhZ_KztV_3qO5GYRqNs0i6Q"/>
+<button class="absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-0 left-0 w-full p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-white/90 backdrop-blur-md">
+<button class="w-full py-3 bg-primary text-on-primary font-label-caps text-[10px] tracking-widest">QUICK ADD</button>
+</div>
+</div>
+<div class="flex justify-between items-start pt-2">
+<div>
+<h5 class="font-body-md text-primary mb-1">Cashmere V-Neck</h5>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[12px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-secondary">(38)</span>
+</div>
+</div>
+<span class="font-body-md font-semibold">$420</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Why Choose Us -->
+<section class="py-section-gap border-y border-outline-variant/30">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter reveal">
+<div class="text-center p-stack-md">
+<span class="material-symbols-outlined text-4xl mb-stack-md text-brand-gold" data-icon="workspace_premium">workspace_premium</span>
+<h6 class="font-label-caps text-label-caps mb-2">Premium Quality</h6>
+<p class="text-sm text-secondary">Finest fabrics sourced from heritage mills globally.</p>
+</div>
+<div class="text-center p-stack-md">
+<span class="material-symbols-outlined text-4xl mb-stack-md text-brand-gold" data-icon="local_shipping">local_shipping</span>
+<h6 class="font-label-caps text-label-caps mb-2">Fast Shipping</h6>
+<p class="text-sm text-secondary">Global express delivery on all luxury orders.</p>
+</div>
+<div class="text-center p-stack-md">
+<span class="material-symbols-outlined text-4xl mb-stack-md text-brand-gold" data-icon="sync_alt">sync_alt</span>
+<h6 class="font-label-caps text-label-caps mb-2">Easy Returns</h6>
+<p class="text-sm text-secondary">30-day complimentary returns for our members.</p>
+</div>
+<div class="text-center p-stack-md">
+<span class="material-symbols-outlined text-4xl mb-stack-md text-brand-gold" data-icon="eco">eco</span>
+<h6 class="font-label-caps text-label-caps mb-2">Sustainable Materials</h6>
+<p class="text-sm text-secondary">A commitment to ethical production and slow fashion.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Trending Banner -->
+<section class="relative h-[716px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A sophisticated campaign banner for a 'Winter Capsule' collection. A model is seen in motion, wearing a heavy charcoal wool overcoat and a cream turtleneck, walking past a modernist glass building. The lighting is crisp and cool-toned, creating a high-fashion editorial feel. The composition has plenty of negative space for text overlays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJVhoKO_jqqCwU6nlVd8psKeougLrQNiwHHFgMrWSUWyYw821GCNaxHeT0QqWEHPaWNKm1qvr9niWAH6UrhL7vzNUk8CfPJIfFv3UBEcUd9gDmw9kBbGX7BkZbwecv7u15ClFQ7jmlW0U8hN8_3Pk44VnVoVsJBLokQJ80sduqEUFbi_SFSnjQff-BTIPqD__e583WWDhx65oC9E3-NqTbeTMCpRxH0xZSQD9BIIbf6ubqzU4030ACAg"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full text-white">
+<div class="max-w-xl reveal">
+<p class="font-label-caps text-label-caps mb-stack-md tracking-[0.3em]">THE WINTER CAPSULE</p>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-md italic">ELEGANCE IN THE COLD</h2>
+<button class="bg-white text-primary px-12 py-5 font-label-caps text-label-caps tracking-widest hover:bg-brand-gold hover:text-white transition-all">Shop the Edit</button>
+</div>
+</div>
+</section>
+<!-- 8. Customer Testimonials -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-section-gap reveal">
+<h3 class="font-headline-md text-headline-md mb-stack-lg italic">VOICES OF AESTHETE</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="p-stack-lg bg-surface border border-outline-variant/30 text-left hover:shadow-lg transition-shadow">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-secondary italic mb-6">"The quality of the cashmere is unlike anything I've owned. It truly feels like an investment piece that will last for decades."</p>
+<div>
+<p class="font-label-caps text-label-caps text-primary">ELIZABETH WARD</p>
+<p class="text-[10px] text-secondary">Verified Customer</p>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="p-stack-lg bg-surface border border-outline-variant/30 text-left hover:shadow-lg transition-shadow">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-secondary italic mb-6">"Impeccable tailoring. The silk trousers drape perfectly and the attention to detail in the stitching is just incredible."</p>
+<div>
+<p class="font-label-caps text-label-caps text-primary">MARCUS REED</p>
+<p class="text-[10px] text-secondary">Verified Customer</p>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="p-stack-lg bg-surface border border-outline-variant/30 text-left hover:shadow-lg transition-shadow">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-brand-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-secondary italic mb-6">"Fast shipping to London and beautiful eco-friendly packaging. AESTHETE is now my go-to for minimalist luxury."</p>
+<div>
+<p class="font-label-caps text-label-caps text-primary">SOPHIA CHEN</p>
+<p class="text-[10px] text-secondary">Verified Customer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Instagram Gallery -->
+<section class="pb-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto mb-stack-md flex justify-between items-end reveal">
+<h3 class="font-label-caps text-label-caps tracking-[0.2em]">SHOP THE LOOK @AESTHETE</h3>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5">
+<div class="aspect-square relative group overflow-hidden reveal">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A lifestyle photo for Instagram showing a close-up of high-end accessories: a leather handbag and gold jewelry resting on a marble table next to a cup of espresso. Minimalist, bright, and upscale." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACvb5ZgsRqoi77pTJ8rVObrUHE-1UyR_IJoZb5za1pvetYVz7Kk1EHepqd9Wh5RAkRd189Rq7IOqHHeQo9jogAJGIqVPVn99ilqfRb_c2GMFR3XgFnBGY69dLIC5pMV5U2ErqaVaf9Ooec-oZf_2h72FPe41rTmpw0nCWr6z5CaYuG90UldDavJB8M48vMafPabUrWOzAEczlRDqc_keV_UYa6vYhB57xdzggiXQhOxLIYLgVEQuMlKw"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden reveal delay-100">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A street style shot of a woman in an all-white AESTHETE outfit walking through a minimalist urban plaza. Bright daylight and clean architectural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIxOTFUEHJa1HHjzLGuFGrngzLGadnSwP4KmH31yaIu_Gct_f3iAZyxudoDQpaBthtNhxHJJb-x0Mtv7f0su9h1mErT89BY2L_LJldOdIVWltp-o-BG3BUpj-N5dDOlptqlviuBQ9yhtKNnW3RYaAycxy2kDt3q3_aeWXbpmW3EPYa_QuaDRKxsUHjLiHxtrBVReKxXhAz47ByHKz1f_Vz_9We8zSTtf-i6Xiv2zetKUZJfqAVdKCgOw"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden reveal delay-200">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist interior shot featuring a single AESTHETE coat hanging on a sleek wooden rack against a white gallery wall. Quiet luxury and plenty of white space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-1fgjpFmrMPu-WKOwVFjl9GCQTCuXYl5Ocq9oPoi-eaOxt-xXCfiw_pxnHg93W_IIz1geqoBdaSaD5kE9nmgR-dLe6TUSKwChEhDM8v0dJUIrmRA4KP_E5dnaxsoLHGGH8tqChoT9lbKCAuDyW90jL7Y42kqB8T1BevNgP-NsieXKic1J3hnePNr7xCbjx6SRPzdNUdsI2-p8nbRaOzh-oksbRDYxU7mcrHRXXaYCwc3w_XTml4LJuQ"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden reveal delay-300">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Detail shot of a hand touching a fine cashmere fabric. The lighting emphasizes the softness and weave of the material. Warm, neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMV6yAO8bPtDunyS1Bylv1KOPuX8T3aCP6h9hNtntNwhuauFcO6Pd1nvN7kgqA0iLbOpzYPtGf6lHjOr0zejS1Qh5eczD4ifIrPEuzoVlb9_zwM-wdejBcrxETiVTStf8rzYM4OBcKGPgsbk-2kRsDAIQY2LcOl08yvtNdbFaiOPD6I85vyLd_axtaodHw3dZnIYEfLVaICbnA-dy2DiXhHxP3SU9oPelj0hm2Q-FFUoc8Kbv0cWDtig"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden reveal delay-400">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A man in a sharp black suit from the AESTHETE collection leaning against a vintage car in a European city at dusk. Moody yet clean lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpnFGAwckLzBO9vLGYJbKbeB2OA7AIeBQXv6NnotlcoaBtsd3sw_t4ACgvEjxvwVkvtriZyzbyhmY7S-eg5vCRiW_pMRY5gzKo1XLeykxQNVYNhpnQR0yBl1BMOsz-b6tP6Ie1eJIn1gRM3CoqW9HfOfYpxvZfvJ-np9mGD3bNxA4XChhXF1nDHQOpzuEWfoCqYB7GcrxR4Alyax9KI6dOFuo299Wwbzxx3Z9xbUDK8Ph9E4M_j7Wx3Q"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Newsletter -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="px-margin-desktop max-w-2xl mx-auto text-center reveal">
+<h3 class="font-headline-md text-headline-md mb-4">JOIN THE AESTHETE CIRCLE</h3>
+<p class="font-body-md text-secondary mb-stack-lg">Receive exclusive access to new arrivals, private sales, and editorial lookbooks.</p>
+<form class="flex flex-col sm:flex-row gap-0 border-b border-primary">
+<input class="flex-grow bg-transparent border-none focus:ring-0 py-4 font-label-caps text-[12px] placeholder:text-secondary-fixed-dim" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="py-4 px-8 font-label-caps text-label-caps text-primary hover:text-brand-gold transition-colors" type="submit">SUBSCRIBE</button>
+</form>
+<p class="text-[10px] text-secondary mt-4">By subscribing, you agree to our Privacy Policy and Terms of Service.</p>
+</div>
+</section>
+<!-- 11. Footer -->
+<footer class="bg-surface border-t border-outline-variant w-full">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<!-- Brand Info -->
+<div class="space-y-stack-md">
+<h2 class="font-display-lg text-display-lg-mobile text-primary">AESTHETE</h2>
+<p class="font-body-md text-secondary max-w-xs">Curating the essentials for a life of purpose and refined taste. Crafted in limited quantities.</p>
+</div>
+<!-- Quick Links -->
+<div class="space-y-stack-md">
+<h6 class="font-label-caps text-label-caps font-semibold">Shop</h6>
+<ul class="space-y-2">
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">Shop All</a></li>
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">New Arrivals</a></li>
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">Size Guide</a></li>
+</ul>
+</div>
+<!-- Support Links -->
+<div class="space-y-stack-md">
+<h6 class="font-label-caps text-label-caps font-semibold">Help</h6>
+<ul class="space-y-2">
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">Shipping & Returns</a></li>
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">Contact Us</a></li>
+<li><a class="text-secondary hover:text-primary hover:translate-x-1 transition-all inline-block" href="#">Our Story</a></li>
+</ul>
+</div>
+<!-- Social & Copyright -->
+<div class="space-y-stack-md">
+<h6 class="font-label-caps text-label-caps font-semibold">Follow Us</h6>
+<div class="flex gap-stack-md">
+<a class="text-secondary hover:text-brand-gold transition-colors" href="#">Instagram</a>
+<a class="text-secondary hover:text-brand-gold transition-colors" href="#">Pinterest</a>
+<a class="text-secondary hover:text-brand-gold transition-colors" href="#">LinkedIn</a>
+</div>
+<div class="pt-8">
+<p class="text-[10px] text-secondary tracking-widest uppercase">© 2024 AESTHETE. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+        // Reveal on scroll
+        const reveals = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            reveals.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.9) {
+                    el.classList.add('active');
+                }
+            });
+        };
+
+        // Header scroll behavior
+        let lastScrollY = window.scrollY;
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            revealOnScroll();
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'shadow-sm');
+                header.classList.remove('py-stack-md');
+            } else {
+                header.classList.remove('py-2', 'shadow-sm');
+                header.classList.add('py-stack-md');
+            }
+            
+            // Hide on scroll down, show on scroll up logic could be added here
+            lastScrollY = window.scrollY;
+        });
+
+        // Initial run
+        window.onload = revealOnScroll;
+    </script>
+</body></html>
+
+Rule - 1. Follow same design structure across all pages 
+2.Chnage images here that should be genrated by ai but hight widht and should look real make sure about that okk 
+
+
+Product : 
+Product Title
+Description
+Price
+Size
+Category
+Classic Crew Neck T-Shirt
+Soft cotton everyday crew neck t-shirt for casual wear.
+$19.99
+XS-XL
+Womens
+High-Waist Skinny Jeans
+Stretch denim jeans with a flattering high-rise fit.
+$49.99
+26-34
+Womens
+Oversized Hoodie
+Cozy fleece-lined hoodie with kangaroo pocket.
+$39.99
+S-XL
+Womens
+Cropped Ribbed Tank Top
+Stretch ribbed crop top for everyday styling.
+$17.99
+XS-L
+Womens
+Denim Jacket
+Classic button-up denim jacket with front pockets.
+$59.99
+S-XL
+Womens
+Floral Wrap Dress
+Lightweight wrap dress with floral print.
+$54.99
+XS-XL
+Womens
+Pleated Mini Skirt
+Stylish pleated skirt for casual outings.
+$34.99
+XS-L
+Womens
+Relaxed Fit Joggers
+Soft cotton joggers with elastic waistband.
+$32.99
+S-XL
+Womens
+Satin Button-Up Shirt
+Elegant satin shirt for work or evening wear.
+$44.99
+XS-XL
+Womens
+Knit Cardigan
+Warm open-front knit cardigan.
+$46.99
+S-XL
+Womens
+Wide-Leg Trousers
+Comfortable high-rise wide-leg pants.
+$42.99
+26-34
+Womens
+Graphic Print Tee
+Trendy printed t-shirt with relaxed fit.
+$21.99
+XS-XL
+Womens
+Cargo Pants
+Functional cargo pants with multiple pockets.
+$47.99
+26-34
+Womens
+Puff Sleeve Blouse
+Elegant blouse with stylish puff sleeves.
+$38.99
+XS-L
+Womens
+Athleisure Leggings
+High-stretch leggings for workouts and casual wear.
+$29.99
+XS-XL
+Womens
+Zip-Up Sweatshirt
+Comfortable zip-front sweatshirt with soft lining.
+$41.99
+S-XL
+Womens
+Linen Shorts
+Breathable linen shorts with drawstring waist.
+$27.99
+XS-L
+Womens
+Polo T-Shirt
+Smart casual polo with breathable cotton fabric.
+$24.99
+S-XL
+Womens
+Quilted Puffer Vest
+Lightweight insulated vest for layering.
+$52.99
+S-XL
+Womens
+Maxi Summer Dress
+Flowing sleeveless maxi dress for warm weather.
+$56.99
+XS-XL
+Womens
+Essential Crew Neck T-Shirt
+Premium cotton t-shirt with classic fit.
+$19.99
+S-XXL
+Mens
+Slim Fit Jeans
+Modern slim-fit denim jeans with stretch fabric.
+$54.99
+30-40
+Mens
+Pullover Hoodie
+Warm fleece hoodie with adjustable drawstring.
+$42.99
+S-XXL
+Mens
+Polo Shirt
+Smart casual polo shirt with breathable fabric.
+$29.99
+S-XXL
+Mens
+Bomber Jacket
+Lightweight bomber jacket with zip closure.
+$69.99
+S-XXL
+Mens
+Chino Pants
+Classic cotton chinos suitable for work or casual wear.
+$49.99
+30-40
+Mens
+Cargo Shorts
+Durable cargo shorts with utility pockets.
+$34.99
+30-40
+Mens
+Flannel Shirt
+Soft plaid flannel shirt for cooler days.
+$39.99
+S-XXL
+Mens
+Denim Jacket
+Timeless denim jacket with button closure.
+$64.99
+S-XXL
+Mens
+Athletic Joggers
+Stretch joggers with tapered fit.
+$36.99
+S-XXL
+Mens
+Graphic Hoodie
+Casual hoodie featuring modern graphic print.
+$44.99
+S-XXL
+Mens
+V-Neck Sweater
+Soft knit sweater perfect for layering.
+$47.99
+S-XXL
+Mens
+Linen Shirt
+Breathable linen shirt for summer comfort.
+$41.99
+S-XXL
+Mens
+Crew Neck Sweatshirt
+Everyday sweatshirt with brushed fleece interior.
+$35.99
+S-XXL
+Mens
+Utility Overshirt
+Heavyweight overshirt with chest pockets.
+$51.99
+S-XXL
+Mens
+Performance T-Shirt
+Moisture-wicking athletic performance tee.
+$27.99
+S-XXL
+Mens
+Relaxed Fit Shorts
+Comfortable cotton shorts with elastic waistband.
+$28.99
+S-XXL
+Mens
+Quilted Vest
+Lightweight insulated vest for outdoor wear.
+$55.99
+S-XXL
+Mens
+Henley Long Sleeve T-Shirt
+Classic three-button Henley in soft cotton.
+$31.99
+S-XXL
+Mens
+Puffer Jacket
+Warm insulated jacket for winter weather.
+$89.99
+S-XXL
+Mens
+Kids Graphic T-Shirt
+Fun printed cotton t-shirt for everyday wear.
+$14.99
+2Y-10Y
+Kids
+Kids Denim Overalls
+Durable denim overalls with adjustable straps.
+$29.99
+2Y-10Y
+Kids
+Kids Hoodie
+Soft fleece hoodie with front pocket.
+$24.99
+2Y-10Y
+Kids
+Kids Jogger Pants
+Comfortable cotton joggers with elastic cuffs.
+$21.99
+2Y-10Y
+Kids
+Kids Polo Shirt
+Smart casual polo for school and outings.
+$18.99
+2Y-10Y
+Kids
+Kids Denim Jacket
+Classic denim jacket with button front.
+$34.99
+2Y-10Y
+Kids
+Kids Leggings
+Stretch leggings for active play.
+$16.99
+2Y-10Y
+Kids
+Kids Puffer Vest
+Lightweight quilted vest for layering.
+$27.99
+2Y-10Y
+Kids
+Kids Sweatshirt
+Cozy crew neck sweatshirt for everyday comfort.
+$22.99
+2Y-10Y
+Kids
+Kids Shorts Set
+Matching t-shirt and shorts outfit for summer.
+$26.99
+2Y-10Y
+Kids
+Rule -  create all product images respective matching name and make sure it should look real 
+
+
+Page
+Recommended Sections
+Shop
+Hero Banner, Featured Categories, New Arrivals, Best Sellers, Trending Products, Featured Brands, Offers, Customer Reviews, Newsletter, FAQ, Footer
+Product Category Pages
+Category Banner, Breadcrumbs, Filters, Sort Options, Product Grid/List, Pagination, Recently Viewed, Related Categories, Newsletter
+Product Details Page
+Product Images Gallery, Product Information, Price, Variants (Size/Color), Quantity Selector, Add to Cart, Buy Now, Wishlist, Product Description, Specifications, Reviews & Ratings, Related Products, Frequently Bought Together, Shipping & Returns, FAQ
+Search Results
+Search Bar, Search Suggestions, Filters, Sort Options, Results Count, Product Grid, No Results Message, Recently Viewed
+Shopping Cart
+Cart Items, Quantity Update, Remove Item, Coupon Code, Order Summary, Shipping Estimate, Continue Shopping, Checkout Button, Recommended Products
+Checkout
+Login/Guest Checkout, Billing Address, Shipping Address, Shipping Method, Payment Method, Order Summary, Promo Code, Place Order Button, Trust Badges
+My Account
+Dashboard, Profile Information, Order History, Saved Addresses, Payment Methods, Wishlist, Returns, Account Settings, Logout
+Wishlist
+Saved Products, Stock Status, Move to Cart, Remove Item, Share Wishlist
+Order Tracking
+Order Number Search, Order Status Timeline, Shipment Details, Estimated Delivery, Contact Support
+About Us
+Company Story, Mission & Vision, Our Team, Why Choose Us, Milestones, Certifications, Testimonials, CTA
+Contact Us
+Contact Form, Phone Number, Email, Address, Business Hours, Google Map, Social Media Links, FAQ
+FAQ
+Search FAQ, Categories, Accordion Questions & Answers, Contact Support CTA
+Privacy Policy
+Introduction, Information Collected, Data Usage, Cookies, Third-Party Services, User Rights, Security, Contact Information
+Terms & Conditions
+Introduction, User Responsibilities, Orders, Payments, Shipping, Returns, Intellectual Property, Limitation of Liability, Contact
+Shipping Policy
+Shipping Locations, Delivery Time, Shipping Charges, Processing Time, Tracking Information, Delays, International Shipping
+Return & Refund Policy
+Return Eligibility, Return Process, Refund Timeline, Exchange Policy, Non-Returnable Items, Contact Support
+Payment Methods
+Accepted Payment Options, Payment Security, EMI/Installments (if available), Currency Information, FAQs
+Blog (Optional)
+Featured Articles, Categories, Search, Latest Posts, Popular Posts, Newsletter, Related Articles
+Offers/Deals (Optional)
+Hero Banner, Ongoing Offers, Coupon Codes, Flash Sale, Limited-Time Deals, Bundle Offers, Terms & Conditions
+404 Page
+Error Message, Search Bar, Popular Categories, Continue Shopping Button, Homepage Link, Contact Support
+*Global Sections (Visible on Almost Every Page)
+Header
+Logo
+Navigation Menu
+Search
+Wishlist
+Cart
+My Account
+Announcement Bar
+Breadcrumbs (where applicable)
+Newsletter Signup
+Footer
+Quick Links
+Customer Service
+Categories
+Social Media
+Contact Information
+Payment Icons
+Copyright
+
+
+Design Consistency Rule
+Maintain a consistent design structure across all pages. Use the same layout, spacing, typography, color palette, button styles, icons, and UI components throughout the website. Keep the header, footer, navigation, forms, cards, and other reusable elements consistent to provide a seamless user experience while allowing page-specific content and functionality where needed.You can also add these supporting rules:
+Use the same grid system and responsive breakpoints across all pages.
+Keep section spacing and padding consistent.
+Reuse the same button styles, hover states, and form components.
+Maintain consistent heading hierarchy (H1–H6) and typography.
+Use a unified color palette and icon style.
+Keep navigation and footer identical across the site.
+Ensure animations and transitions are consistent and subtle.
+Follow the established design system for all new pages and components.
