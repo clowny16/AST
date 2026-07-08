@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Search, Heart, ShoppingBag, Menu } from 'lucide-react';
+import { Search, Heart, ShoppingBag, Menu, User } from 'lucide-react';
 import { useNavigationStore } from '@/stores/navigation';
 import { useCartStore } from '@/stores/cart';
 import { useWishlistStore } from '@/stores/wishlist';
@@ -93,6 +93,9 @@ export function Header() {
                 {wishlistCount}
               </span>
             )}
+          </button>
+          <button onClick={() => navigate('account')} className="hover:opacity-70 transition-opacity hidden md:block" aria-label="My Account">
+            <User size={20} />
           </button>
           <button onClick={() => navigate('cart')} className="hover:opacity-70 transition-opacity relative">
             <ShoppingBag size={20} />
