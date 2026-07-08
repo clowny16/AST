@@ -62,3 +62,33 @@ Generated 15 site images to /home/z/my-project/public/images/site/:
 
 Note: Original spec requested 1440x720 for hero/shop images but API requires dimensions to be multiples of 32. Used 1344x768 as the closest supported landscape alternative.
 All 15/15 images generated successfully. 0 failures.
+---
+Task ID: 3
+Agent: Main Agent
+Task: Hero slider rebuild with proper sliding animation, high-quality realistic images, Kids collection section, and Collections alignment fix
+
+Work Log:
+- Generated 4 new high-quality realistic hero images (1344x768) via z-ai image-gen:
+  - hero-1.png: Editorial luxury fashion, woman in black silk dress, modern architectural space
+  - hero-2.png: Woman in cream cashmere coat, autumn park, golden hour
+  - hero-3.png: Man in tailored charcoal suit, luxury penthouse, city skyline
+  - hero-4.png: Woman in white linen + beige silk blouse, Mediterranean villa terrace
+- Generated 1 new collection image: collection-kids.png (768x1344) — kids in premium neutral clothing
+- Rebuilt hero slider using framer-motion AnimatePresence with proper horizontal slide animation:
+  - Slides move left/right as complete units (image + content move together)
+  - Content is overlaid on the slide and sticks to it during transition
+  - Added slide counter (01/04), progress bar, scroll indicator, pause on hover
+  - Slide 4 has right-aligned content for visual variety
+  - Auto-advance with 6s interval, progress bar visualization
+- Added Kids collection section between Men and New Arrivals in THE COLLECTIONS
+- Fixed collections grid alignment: changed from unbalanced 5-col grid to clean 2×2 equal grid
+  - All 4 cards (Women, Men, Kids, New Arrivals) same aspect ratio (3:4)
+  - Consistent gaps, aligned edges on both desktop and mobile
+  - VLM-verified: 9/10 rating for alignment, balance, professionalism
+- Each collection card has hover "Shop Now" button overlay
+- Added "Explore" subheading label above THE COLLECTIONS title
+
+Stage Summary:
+- Hero slider: proper horizontal sliding animation with 4 realistic AI-generated images, content sticks to slides
+- Collections: 2×2 perfectly aligned grid with 4 equal cards (Women, Men, Kids, New Arrivals)
+- 0 browser console errors, all changes verified on desktop (1440px) and mobile (375px)
