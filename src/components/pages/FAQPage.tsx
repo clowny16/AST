@@ -31,7 +31,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
 };
 
 export function FAQPage() {
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
   const [search, setSearch] = useState('');
   const [openItems, setOpenItems] = useState<string[]>([]);
 

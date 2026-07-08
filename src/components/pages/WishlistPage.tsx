@@ -11,7 +11,7 @@ import type { ProductData } from '@/components/shared/ProductCard';
 export function WishlistPage() {
   const { items, removeItem } = useWishlistStore();
   const addItem = useCartStore((s) => s.addItem);
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
   const [products, setProducts] = useState<ProductData[]>([]);
 
   useEffect(() => {

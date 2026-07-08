@@ -17,7 +17,7 @@ const team = [
 ];
 
 export function AboutPage() {
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
 
   return (
     <div>

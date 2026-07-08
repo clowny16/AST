@@ -10,7 +10,7 @@ const orders = [
 ];
 
 export function AccountPage() {
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
 
   return (
     <div className="px-4 md:px-16 max-w-[1440px] mx-auto py-8">

@@ -7,7 +7,7 @@ import { useState } from 'react';
 
 export function CartPage() {
   const { items, removeItem, updateQuantity, getTotal, clearCart } = useCartStore();
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
   const [coupon, setCoupon] = useState('');
   const [couponApplied, setCouponApplied] = useState(false);
 

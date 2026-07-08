@@ -7,7 +7,7 @@ import { CheckCircle, ShoppingBag } from 'lucide-react';
 
 export function CheckoutPage() {
   const { items, getTotal, clearCart } = useCartStore();
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
   const [orderPlaced, setOrderPlaced] = useState(false);
   const [form, setForm] = useState({ name: '', email: '', address: '', city: '', state: '', zip: '', country: 'US', card: '', expiry: '', cvv: '', shippingMethod: 'standard' });
 

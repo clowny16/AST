@@ -5,7 +5,7 @@ import { useNavigationStore } from '@/stores/navigation';
 import { RevealOnScroll } from '@/components/shared/RevealOnScroll';
 
 export function NotFoundPage() {
-  const navigate = useNavigationStore();
+  const navigate = useNavigationStore((s) => s.navigate);
 
   return (
     <div className="flex flex-col items-center justify-center py-32 px-4 text-center">
