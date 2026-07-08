@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "AESTHETE | The Art of Essentials",
   description: "Curating the essentials for a life of purpose and refined taste. A curated collection of timeless silhouettes crafted for the modern wardrobe.",
   icons: {
-    icon: "/logo.svg",
+    icon: "/favicon.svg",
   },
 };
 
