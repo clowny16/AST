@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Search, Heart, ShoppingBag, Menu, X } from 'lucide-react';
+import { Search, Heart, ShoppingBag, Menu } from 'lucide-react';
 import { useNavigationStore } from '@/stores/navigation';
 import { useCartStore } from '@/stores/cart';
 import { useWishlistStore } from '@/stores/wishlist';
@@ -14,24 +14,45 @@ const navLinks = [
   { label: 'Contact', page: 'contact' as const },
 ];
 
+const ANNOUNCEMENT_HEIGHT = 32;
+
 export function Header() {
   const { currentPage, navigate, setMobileMenuOpen, setSearchOpen } = useNavigationStore();
   const cartCount = useCartStore((s) => s.getItemCount());
   const wishlistCount = useWishlistStore((s) => s.items.length);
   const [scrolled, setScrolled] = useState(false);
+  const [headerTop, setHeaderTop] = useState(ANNOUNCEMENT_HEIGHT);
+
+  // Hydration guard: defer badge rendering until client mounts
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
-    window.addEventListener('scroll', onScroll);
+    let ticking = false;
+    const onScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const y = window.scrollY;
+          setScrolled(y > 50);
+          setHeaderTop(y > ANNOUNCEMENT_HEIGHT ? 0 : ANNOUNCEMENT_HEIGHT - y);
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
   return (
     <header
-      className={`fixed top-0 w-full z-50 transition-all duration-500 bg-white/80 backdrop-blur-md border-b border-[#c4c7c7]/30 ${
+      className={`fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-[#c4c7c7]/30 ${
         scrolled ? 'py-2 shadow-sm' : 'py-3 md:py-4'
       }`}
-      style={{ top: 32 }}
+      style={{ top: headerTop }}
     >
       <div className="flex justify-between items-center px-4 md:px-16 max-w-[1440px] mx-auto">
         {/* Left Nav */}
@@ -67,7 +88,7 @@ export function Header() {
             className="hover:opacity-70 transition-opacity hidden md:block relative"
           >
             <Heart size={20} />
-            {wishlistCount > 0 && (
+            {mounted && wishlistCount > 0 && (
               <span className="absolute -top-1 -right-1 bg-brand-gold text-[8px] text-white rounded-full w-3.5 h-3.5 flex items-center justify-center">
                 {wishlistCount}
               </span>
@@ -75,7 +96,7 @@ export function Header() {
           </button>
           <button onClick={() => navigate('cart')} className="hover:opacity-70 transition-opacity relative">
             <ShoppingBag size={20} />
-            {cartCount > 0 && (
+            {mounted && cartCount > 0 && (
               <span className="absolute -top-1 -right-1 bg-brand-gold text-[8px] text-white rounded-full w-3.5 h-3.5 flex items-center justify-center">
                 {cartCount}
               </span>

@@ -62,11 +62,15 @@ export function ShopPage() {
   return (
     <div>
       {/* Hero Banner */}
-      <section className="relative h-48 md:h-64 flex items-center justify-center bg-[#e9e8e7]">
+      <section className="relative h-48 md:h-64 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/images/site/heading-shop.png" alt="" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-black/40" />
+        </div>
         <RevealOnScroll>
-          <div className="text-center">
+          <div className="relative z-10 text-center text-white">
             <h1 className="font-display text-3xl md:text-5xl">SHOP ALL</h1>
-            <p className="text-sm text-[#5e5e5d] mt-2">{total} Products</p>
+            <p className="text-sm text-white/80 mt-2">{total} Products</p>
           </div>
         </RevealOnScroll>
       </section>
@@ -121,7 +125,7 @@ export function ShopPage() {
         </div>
 
         {/* Filters */}
-        {(showFilters || typeof window !== 'undefined' && window.innerWidth >= 768) && (
+        {(showFilters) && (
           <div className="flex flex-wrap gap-4 mb-8 p-4 bg-[#f5f3f3]">
             <div className="flex items-center gap-2">
               <label className="text-[11px] uppercase tracking-wider text-[#5e5e5d]">Price:</label>

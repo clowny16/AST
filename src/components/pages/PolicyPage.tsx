@@ -63,8 +63,12 @@ export function PolicyPage({ policyType }: { policyType: string }) {
 
   return (
     <div>
-      <section className="relative h-48 md:h-64 flex items-center justify-center bg-[#e9e8e7]">
-        <h1 className="font-display text-3xl md:text-5xl">{policy.title}</h1>
+      <section className="relative h-48 md:h-64 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/images/site/heading-about.png" alt="" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-black/40" />
+        </div>
+        <h1 className="relative z-10 font-display text-3xl md:text-5xl text-white">{policy.title}</h1>
       </section>
 
       <div className="px-4 md:px-16 max-w-3xl mx-auto py-16">

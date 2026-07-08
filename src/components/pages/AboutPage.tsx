@@ -22,9 +22,13 @@ export function AboutPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative h-64 md:h-96 flex items-center justify-center bg-[#e9e8e7]">
+      <section className="relative h-64 md:h-96 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/images/site/heading-about.png" alt="" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-black/40" />
+        </div>
         <RevealOnScroll>
-          <div className="text-center">
+          <div className="relative z-10 text-center text-white">
             <p className="text-[11px] uppercase tracking-[0.3em] text-brand-gold mb-3">Our Story</p>
             <h1 className="font-display text-4xl md:text-6xl">AESTHETE</h1>
           </div>

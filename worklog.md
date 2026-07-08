@@ -36,3 +36,29 @@ Stage Summary:
 - Responsive design with shadcn/ui, Tailwind CSS 4, Playfair Display + Inter fonts
 - All browser-verified: navigation, data fetching, cart operations, wishlist operations
 - Lint clean (0 errors, 1 expected warning)
+---
+Task ID: 2
+Agent: Image Generation Agent
+Task: Generate 15 site images for AESTHETE luxury e-commerce site
+Status: COMPLETED
+Timestamp: 2025-07-08
+
+Generated 15 site images to /home/z/my-project/public/images/site/:
+- hero-1.png (1344x768) — 68K — luxury fashion brand hero, model in black outfit
+- hero-2.png (1344x768) — 86K — woman in cream silk dress, golden hour gallery
+- hero-3.png (1344x768) — 61K — man in navy suit, art gallery
+- collection-women.png (768x1344) — 46K — womenswear collection, flowing white dress
+- collection-men.png (768x1344) — 136K — menswear collection, charcoal overcoat
+- collection-new.png (1344x768) — 149K — new arrivals flat lay, silk and cashmere
+- winter-banner.png (1344x768) — 154K — winter campaign, cream cashmere coat in forest
+- insta-1.png (1024x1024) — 136K — flat lay, silk camisole and gold jewelry
+- insta-2.png (1024x1024) — 129K — hands adjusting cashmere scarf
+- insta-3.png (1024x1024) — 179K — leather loafers flat lay
+- insta-4.png (1024x1024) — 76K — leather bag and sunglasses still life
+- insta-5.png (1024x1024) — 171K — cashmere knitwear texture closeup
+- heading-shop.png (1344x768) — 156K — store interior, minimalist racks
+- heading-about.png (1344x768) — 150K — fashion atelier, fabric rolls
+- heading-contact.png (1344x768) — 123K — modern office interior
+
+Note: Original spec requested 1440x720 for hero/shop images but API requires dimensions to be multiples of 32. Used 1344x768 as the closest supported landscape alternative.
+All 15/15 images generated successfully. 0 failures.

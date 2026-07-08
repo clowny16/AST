@@ -20,9 +20,13 @@ export function ContactPage() {
 
   return (
     <div>
-      <section className="relative h-48 md:h-64 flex items-center justify-center bg-[#e9e8e7]">
+      <section className="relative h-48 md:h-64 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/images/site/heading-contact.png" alt="" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-black/40" />
+        </div>
         <RevealOnScroll>
-          <h1 className="font-display text-4xl md:text-5xl">CONTACT US</h1>
+          <h1 className="relative z-10 font-display text-4xl md:text-5xl text-white">CONTACT US</h1>
         </RevealOnScroll>
       </section>
 

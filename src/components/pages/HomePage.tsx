@@ -1,7 +1,7 @@
 'use client';
 
-import { useState, useEffect } from 'react';
-import { ShoppingBag } from 'lucide-react';
+import { useState, useEffect, useCallback } from 'react';
+import { ShoppingBag, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useNavigationStore } from '@/stores/navigation';
 import { useCartStore } from '@/stores/cart';
 import { useWishlistStore } from '@/stores/wishlist';
@@ -9,18 +9,51 @@ import { ProductCard, type ProductData } from '@/components/shared/ProductCard';
 import { StarRating } from '@/components/shared/StarRating';
 import { RevealOnScroll } from '@/components/shared/RevealOnScroll';
 
-const HERO_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuBIwM6NbEgsybFN1iU_rxazrs4cKOKTA2Sduah0vQkiliGnrLqJj06OE1SoLx2g_tACpiVsyEanWBftPm_KVfZE6k5-YvB26MDT5geBy1qc4V9DW-MOFNhhKExcE3vthJkkfa5yMz4uf5Z-oHZBG_QEPyHLg2-zEpxY_cKTXv9v1egxRx4RGUMc0P4Ao6Kbm2YZF2Ln1Obqke4zCfXWFT1lwFzg4_MEsG-Pwli3aje8aH54FQMzKBDVzw';
-const WOMEN_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuDuK0uE59rOKnqv9UOlKpGkcT_9rsu_gyWiF6yDYpcflf23mJ5rKaZ6iJKbLyzMoEOrASK9OWkKiwwECv9dCjlkwxHCPBg8KE0QegAZIKunIdHfubaSFXlwWRRuYc4y9BSKSPM01ZM39HDx3j263YVzpeOvXij2uVjBI5YZnG14SzbrDVE4BgUV2xM1wd4c0AMuqE6LmORNEvZMv5xQYbnqo83wVcze1LfTm06VQRJAdbJhNtmSFJZYEg';
-const MEN_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuBNZGGHlj0rHhRtCDP0lV7yBhoIvPavLQ1qfnMEh3wWJwcn1-WezC1ZIK1Cs-C5Pg0MQjoGHrVhPKDPGKqDq7t4PDNASrrpmtEBGz6-dDuh1YI_uciVaObps7bBCFg48vjoxsp6JbkHprK04Pa48c6OQ9QoZkEYSvrYOYr7la8t9hYT5v9FiwxmyGlbtnZ7DUBaWLXBxAiyt6AshBMTyWRhFs_GLCt_Eu74k6byFLqYLoEwSc4RcL7EOQ';
-const NEWARR_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuBq9mohLPz5UeE7Bp7FhSxM5JwoWP9iSrltVt4E8j1_VUSwuGsMYU454IumwM0ddfEMJ5npBJEt-RfN8FiwylhCW_-4nmJ1yK9dLmTPHkZKcn3TLc2H83YRcoMo_S3vViLVdtGOZJrRoiGjKdZpTQeOgW-FZwy6IfFYXaoMA7BigbcRwDqX53IaSoBGoAqHqMi85VuXYKtJT0IVRFR5mX7uy9vOqjuddnFeVfeWQUfx0y2L136-FXhRYA';
-const WINTER_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuAJVhoKO_jqqCwU6nlVd8psKeougLrQNiwHHFgMrWSUWyYw821GCNaxHeT0QqWEHPaWNKm1qvr9niWAH6UrhL7vzNUk8CfPJIfFv3UBEcUd9gDmw9kBbGX7BkZbwecv7u15ClFQ7jmlW0U8hN8_3Pk44VnVoVsJBLokQJ80sduqEUFbi_SFSnjQff-BTIPqD__e583WWDhx65oC9E3-NqTbeTMCpRxH0xZSQD9BIIbf6ubqzU4030ACAg';
+// --- All site images (local) ---
+const HERO_SLIDES = [
+  {
+    img: '/images/site/hero-1.png',
+    label: 'Established 2024',
+    title: <>THE ART OF <br /><span className="italic">ESSENTIALS</span></>,
+    desc: 'A curated collection of timeless silhouettes crafted for the modern wardrobe, where form meets function in every stitch.',
+    cta: 'Shop Now',
+    ctaLink: { page: 'shop' as const },
+    cta2: 'Explore Collection',
+    cta2Link: { page: 'shop' as const, params: { filter: 'new' } },
+  },
+  {
+    img: '/images/site/hero-2.png',
+    label: 'New Season',
+    title: <>TIMELESS <br /><span className="italic">ELEGANCE</span></>,
+    desc: 'Discover pieces designed to transcend trends — crafted from the finest materials for a wardrobe that endures.',
+    cta: 'Shop Women',
+    ctaLink: { page: 'shop' as const, params: { category: 'Womens' } },
+    cta2: 'Shop Men',
+    cta2Link: { page: 'shop' as const, params: { category: 'Mens' } },
+  },
+  {
+    img: '/images/site/hero-3.png',
+    label: 'The Capsule Edit',
+    title: <>REFINED <br /><span className="italic">SIMPLICITY</span></>,
+    desc: 'Less is more. Build your perfect capsule with essentials that speak through quality, not volume.',
+    cta: 'View All',
+    ctaLink: { page: 'shop' as const },
+    cta2: 'Our Story',
+    cta2Link: { page: 'about' as const },
+  },
+];
+
+const WOMEN_IMG = '/images/site/collection-women.png';
+const MEN_IMG = '/images/site/collection-men.png';
+const NEWARR_IMG = '/images/site/collection-new.png';
+const WINTER_IMG = '/images/site/winter-banner.png';
 
 const INSTA_IMGS = [
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuACvb5ZgsRqoi77pTJ8rVObrUHE-1UyR_IJoZb5za1pvetYVz7Kk1EHepqd9Wh5RAkRd189Rq7IOqHHeQo9jogAJGIqVPVn99ilqfRb_c2GMFR3XgFnBGY69dLIC5pMV5U2ErqaVaf9Ooec-oZf_2h72FPe41rTmpw0nCWr6z5CaYuG90UldDavJB8M48vMafPabUrWOzAEczlRDqc_keV_UYa6vYhB57xdzggiXQhOxLIYLgVEQuMlKw',
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuAIxOTFUEHJa1HHjzLGuFGrngzLGadnSwP4KmH31yaIu_Gct_f3iAZyxudoDQpaBthtNhxHJJb-x0Mtv7f0su9h1mErT89BY2L_LJldOdIVWltp-o-BG3BUpj-N5dDOlptqlviuBQ9yhtKNnW3RYaAycxy2kDt3q3_aeWXbpmW3EPYa_QuaDRKxsUHjLiHxtrBVReKxXhAz47ByHKz1f_Vz_9We8zSTtf-i6Xiv2zetKUZJfqAVdKCgOw',
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuC-1fgjpFmrMPu-WKOwVFjl9GCQTCuXYl5Ocq9oPoi-eaOxt-xXCfiw_pxnHg93W_IIz1geqoBdaSaD5kE9nmgR-dLe6TUSKwChEhDM8v0dJUIrmRA4KP_E5dnaxsoLHGGH8tqChoT9lbKCAuDyW90jL7Y42kqB8T1BevNgP-NsieXKic1J3hnePNr7xCbjx6SRPzdNUdsI2-p8nbRaOzh-oksbRDYxU7mcrHRXXaYCwc3w_XTml4LJuQ',
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuCMV6yAO8bPtDunyS1Bylv1KOPuX8T3aCP6h9hNtntNwhuauFcO6Pd1nvN7kgqA0iLbOpzYPtGf6lHjOr0zejS1Qh5eczD4ifIrPEuzoVlb9_zwM-wdejBcrxETiVTStf8rzYM4OBcKGPgsbk-2kRsDAIQY2LcOl08yvtNdbFaiOPD6I85vyLd_axtaodHw3dZnIYEfLVaICbnA-dy2DiXhHxP3SU9oPelj0hm2Q-FFUoc8Kbv0cWDtig',
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuBpnFGAwckLzBO9vLGYJbKbeB2OA7AIeBQXv6NnotlcoaBtsd3sw_t4ACgvEjxvwVkvtriZyzbyhmY7S-eg5vCRiW_pMRY5gzKo1XLeykxQNVYNhpnQR0yBl1BMOsz-b6tP6Ie1eJIn1gRM3CoqW9HfOfYpxvZfvJ-np9mGD3bNxA4XChhXF1nDHQOpzuEWfoCqYB7GcrxR4Alyax9KI6dOFuo299Wwbzxx3Z9xbUDK8Ph9E4M_j7Wx3Q',
+  '/images/site/insta-1.png',
+  '/images/site/insta-2.png',
+  '/images/site/insta-3.png',
+  '/images/site/insta-4.png',
+  '/images/site/insta-5.png',
 ];
 
 const testimonials = [
@@ -34,12 +67,31 @@ export function HomePage() {
   const [featured, setFeatured] = useState<ProductData[]>([]);
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [slideAnimating, setSlideAnimating] = useState(false);
+
+  const goToSlide = useCallback((index: number) => {
+    if (slideAnimating || index === currentSlide) return;
+    setSlideAnimating(true);
+    setTimeout(() => {
+      setCurrentSlide(index);
+      setSlideAnimating(false);
+    }, 300);
+  }, [currentSlide, slideAnimating]);
 
   useEffect(() => {
     fetch('/api/products?featured=true&limit=4')
       .then((r) => r.json())
       .then((d) => setFeatured(d.products || []))
       .catch(() => {});
+  }, []);
+
+  // Auto-advance hero slider
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 6000);
+    return () => clearInterval(interval);
   }, []);
 
   const handleSubscribe = (e: React.FormEvent) => {
@@ -50,40 +102,69 @@ export function HomePage() {
     }
   };
 
+  const slide = HERO_SLIDES[currentSlide];
+
   return (
     <div>
-      {/* Hero */}
+      {/* Hero Slider */}
       <section className="relative h-screen w-full flex items-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img src={HERO_IMG} alt="Hero" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-black/5" />
-        </div>
-        <div className="relative z-10 px-4 md:px-16 max-w-[1440px] mx-auto w-full">
+        {/* Slides */}
+        {HERO_SLIDES.map((s, i) => (
+          <div
+            key={i}
+            className={`absolute inset-0 z-0 transition-opacity duration-700 ${i === currentSlide ? 'opacity-100' : 'opacity-0'}`}
+          >
+            <img src={s.img} alt="Hero" className="w-full h-full object-cover scale-105" />
+            <div className="absolute inset-0 bg-black/5" />
+          </div>
+        ))}
+
+        {/* Content with animation */}
+        <div className="relative z-10 px-4 md:px-16 max-w-[1440px] mx-auto w-full" key={currentSlide}>
           <div className="max-w-2xl">
             <RevealOnScroll>
-              <p className="text-[11px] uppercase tracking-[0.3em] text-black mb-4">Established 2024</p>
+              <p className="text-[11px] uppercase tracking-[0.3em] text-black mb-4 animate-in fade-in slide-in-from-left-4 duration-500">{slide.label}</p>
             </RevealOnScroll>
             <RevealOnScroll delay={100}>
-              <h2 className="font-display text-4xl md:text-[64px] leading-[1.1] tracking-tight text-black mb-4">
-                THE ART OF <br /><span className="italic">ESSENTIALS</span>
+              <h2 className="font-display text-4xl md:text-[64px] leading-[1.1] tracking-tight text-black mb-4 animate-in fade-in slide-in-from-left-4 duration-700 delay-100">
+                {slide.title}
               </h2>
             </RevealOnScroll>
             <RevealOnScroll delay={200}>
-              <p className="text-base md:text-lg text-[#5e5e5d] mb-8 max-w-lg leading-relaxed">
-                A curated collection of timeless silhouettes crafted for the modern wardrobe, where form meets function in every stitch.
+              <p className="text-base md:text-lg text-[#5e5e5d] mb-8 max-w-lg leading-relaxed animate-in fade-in slide-in-from-left-4 duration-700 delay-200">
+                {slide.desc}
               </p>
             </RevealOnScroll>
             <RevealOnScroll delay={300}>
-              <div className="flex flex-col sm:flex-row gap-3">
-                <button onClick={() => navigate('shop')} className="bg-black text-white px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-gray-800 transition-all">
-                  Shop Now
+              <div className="flex flex-col sm:flex-row gap-3 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
+                <button onClick={() => navigate(slide.ctaLink.page, slide.ctaLink.params)} className="bg-black text-white px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-gray-800 active:scale-[0.98] transition-all">
+                  {slide.cta}
                 </button>
-                <button onClick={() => navigate('shop', { filter: 'new' })} className="border border-black text-black px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-black hover:text-white transition-all">
-                  Explore Collection
+                <button onClick={() => navigate(slide.cta2Link.page, slide.cta2Link.params)} className="border border-black text-black px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-black hover:text-white active:scale-[0.98] transition-all">
+                  {slide.cta2}
                 </button>
               </div>
             </RevealOnScroll>
           </div>
+        </div>
+
+        {/* Slider Navigation */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-4">
+          <button onClick={() => goToSlide((currentSlide - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)} className="w-10 h-10 border border-white/50 flex items-center justify-center text-white hover:bg-white/20 transition-all active:scale-90 backdrop-blur-sm">
+            <ChevronLeft size={16} />
+          </button>
+          <div className="flex gap-2">
+            {HERO_SLIDES.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => goToSlide(i)}
+                className={`h-1 rounded-full transition-all duration-500 ${i === currentSlide ? 'w-8 bg-black' : 'w-4 bg-black/30 hover:bg-black/50'}`}
+              />
+            ))}
+          </div>
+          <button onClick={() => goToSlide((currentSlide + 1) % HERO_SLIDES.length)} className="w-10 h-10 border border-white/50 flex items-center justify-center text-white hover:bg-white/20 transition-all active:scale-90 backdrop-blur-sm">
+            <ChevronRight size={16} />
+          </button>
         </div>
       </section>
 
@@ -130,8 +211,8 @@ export function HomePage() {
             </div>
           </RevealOnScroll>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-            {featured.map((p) => (
-              <RevealOnScroll key={p.id}>
+            {featured.map((p, i) => (
+              <RevealOnScroll key={p.id} delay={i * 80}>
                 <ProductCard product={p} />
               </RevealOnScroll>
             ))}
@@ -147,7 +228,7 @@ export function HomePage() {
           </div>
           <RevealOnScroll>
             <div className="text-center mt-12">
-              <button onClick={() => navigate('shop')} className="border border-black text-black px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-black hover:text-white transition-all">
+              <button onClick={() => navigate('shop')} className="border border-black text-black px-10 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-black hover:text-white active:scale-[0.98] transition-all">
                 View All Products
               </button>
             </div>
@@ -165,12 +246,14 @@ export function HomePage() {
                 { icon: '🚚', title: 'Fast Shipping', desc: 'Global express delivery on all luxury orders.' },
                 { icon: '↩️', title: 'Easy Returns', desc: '30-day complimentary returns for our members.' },
                 { icon: '🌿', title: 'Sustainable Materials', desc: 'A commitment to ethical production and slow fashion.' },
-              ].map((item) => (
-                <div key={item.title} className="text-center p-4">
-                  <div className="text-3xl mb-4">{item.icon}</div>
-                  <h6 className="text-[11px] uppercase tracking-[0.15em] font-semibold mb-2">{item.title}</h6>
-                  <p className="text-sm text-[#5e5e5d]">{item.desc}</p>
-                </div>
+              ].map((item, i) => (
+                <RevealOnScroll key={item.title} delay={i * 80}>
+                  <div className="text-center p-4 hover:-translate-y-1 transition-transform duration-300">
+                    <div className="text-3xl mb-4">{item.icon}</div>
+                    <h6 className="text-[11px] uppercase tracking-[0.15em] font-semibold mb-2">{item.title}</h6>
+                    <p className="text-sm text-[#5e5e5d]">{item.desc}</p>
+                  </div>
+                </RevealOnScroll>
               ))}
             </div>
           </RevealOnScroll>
@@ -190,7 +273,7 @@ export function HomePage() {
               <h2 className="font-display text-3xl md:text-[64px] leading-[1.1] mb-6 italic">ELEGANCE IN THE COLD</h2>
               <button
                 onClick={() => navigate('shop', { category: 'Womens' })}
-                className="bg-white text-black px-12 py-5 text-[11px] uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all"
+                className="bg-white text-black px-12 py-5 text-[11px] uppercase tracking-widest hover:bg-brand-gold hover:text-white active:scale-[0.98] transition-all"
               >
                 Shop the Edit
               </button>
@@ -207,7 +290,7 @@ export function HomePage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {testimonials.map((t, i) => (
             <RevealOnScroll key={t.name} delay={i * 100}>
-              <div className="p-6 md:p-8 bg-white border border-[#c4c7c7]/30 hover:shadow-lg transition-shadow h-full">
+              <div className="p-6 md:p-8 bg-white border border-[#c4c7c7]/30 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
                 <div className="mb-4"><StarRating rating={t.rating} size="md" /></div>
                 <p className="text-base text-[#5e5e5d] italic mb-6 leading-relaxed">&ldquo;{t.text}&rdquo;</p>
                 <div>
@@ -248,7 +331,7 @@ export function HomePage() {
             <h3 className="font-display text-2xl md:text-3xl mb-4">JOIN THE AESTHETE CIRCLE</h3>
             <p className="text-base text-[#5e5e5d] mb-8">Receive exclusive access to new arrivals, private sales, and editorial lookbooks.</p>
             {subscribed ? (
-              <p className="text-brand-gold text-sm uppercase tracking-wider">Thank you for subscribing!</p>
+              <p className="text-brand-gold text-sm uppercase tracking-wider animate-in fade-in zoom-in-50">Thank you for subscribing!</p>
             ) : (
               <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row border-b-2 border-black">
                 <input
